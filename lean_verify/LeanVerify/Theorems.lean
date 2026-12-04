@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms nimbus_reentrancy_blocked
+#print axioms nimbus_underpaid_rejected
+#print axioms nimbus_zero_owner_rejected
+#print axioms nimbus_mint_preserves_cap
+#print axioms nimbus_mint_conserves_supply_diff
+end LeanVerify
